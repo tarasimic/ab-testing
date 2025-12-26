@@ -1,0 +1,12 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Outputs (generated files)
+outputs/*.csv
+outputs/*.json
+
+# OS / Editor
+.DS_Store
+.vscode/
